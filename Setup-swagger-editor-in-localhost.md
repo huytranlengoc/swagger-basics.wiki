@@ -5,7 +5,7 @@ $ npm install -g swagger
 $ npm install -g http-server
 $ swagger project create swagger-editor
 ```
-* ( Choose express server and click Enter)
+* ( Choose `express` server and click Enter)
 
 ## Project structure
 

@@ -53,7 +53,7 @@ definitions:
 
 ```
 $ cd src/
-$ http-server --cors -p 8081
+$ http-server --cors -p 8081 -c-1
 ```
 
 Let it run and open new tab:

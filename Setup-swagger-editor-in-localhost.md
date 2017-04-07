@@ -25,7 +25,7 @@ $ swagger project create swagger-editor
         - index.yaml
 ```
 
-**Sample**
+**Sample command**
 
 ```
 $ mkdir src/definitions

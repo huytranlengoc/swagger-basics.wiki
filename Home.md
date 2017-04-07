@@ -48,9 +48,22 @@ definitions:
   $ref: ./definitions/index.yaml
 ```
 
-** Running locally:
+## Running locally:
 
 ```
-$ http-server --cors 
-$ 
+$ cd src/
+$ http-server --cors -p 8081
+```
+
+Let it run and open new tab:
+
+```
+$ cd swagger-editor/
+$ swagger project edit -p 8082
+```
+
+Open address: http://localhost:8082/#!/  
+Select **Preferences** -> **Preferences...**  
+Change **Pointer Resolution Base Path** to: `http://localhost:8081`
+
 

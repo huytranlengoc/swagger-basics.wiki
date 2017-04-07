@@ -3,6 +3,7 @@
 ```
 $ npm install -g swagger
 $ npm install -g http-server
+$ npm install -g json-refs
 $ swagger project create swagger-editor
 ```
 * ( Choose `express` server and click Enter)

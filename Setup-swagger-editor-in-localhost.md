@@ -19,7 +19,7 @@ $ swagger project create swagger-editor
         - info/
            - index.yaml
            - <...>.yaml
-        - path/
+        - paths/
            - index.yaml
            - <...>.yaml
         - index.yaml
@@ -30,7 +30,7 @@ $ swagger project create swagger-editor
 ```
 $ mkdir src/definitions
 $ mkdir src/info
-$ mkdir src/path
+$ mkdir src/paths
 $ touch index.yaml
 ```
 

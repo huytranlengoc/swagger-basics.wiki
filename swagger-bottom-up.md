@@ -39,6 +39,7 @@ Active @EnableSwagger2
 ```
 
 ## Annotations
+[Link ref](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X)
 
 | Annotation         | Description    | Example                                                 |
 | ------------------ | -------------- | ------------------------------------------------------- |

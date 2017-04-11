@@ -45,3 +45,17 @@ Active @EnableSwagger2
 | @ApiModelProperty  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
 | @ApiOperation      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
 | @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)})
+
+## Using Swagger2Markup
+
+### Config
+
+```
+  <dependency>
+      <groupId>io.springfox</groupId>
+      <artifactId>springfox-staticdocs</artifactId>
+      <version>2.6.0</version>
+  </dependency>
+```
+
+###

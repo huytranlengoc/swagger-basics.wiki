@@ -1,4 +1,4 @@
-## Library
+## Library (User springfox)
 
 ```
    <dependency>
@@ -12,3 +12,27 @@
        <version>2.2.2</version>
    </dependency>
 ```
+
+## Configuration
+
+```
+        @Bean
+	public Docket newsApi() {
+		return new Docket(DocumentationType.SWAGGER_2)
+				.groupName("business-api")
+				.select()
+				.apis(RequestHandlerSelectors.any())
+				.paths(PathSelectors.any())
+				.build();
+	}
+	
+	@Bean
+	public ApiInfo appInfo() {
+		return new ApiInfoBuilder().title("Spring boot + swagger")
+				.description("spring boot with swagger")
+				.contact("ngoc huy")
+				.license("apache license")
+				.build();
+	}
+```
+

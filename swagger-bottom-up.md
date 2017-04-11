@@ -83,12 +83,12 @@ it will translate to the Parameter Object.
   })
 ```
 
-####
-####
-####
-####
-####
-####
+#### @ApiModelProperty
+
+```
+@ApiModelProperty(value = "status of user", allowableValues = "available,none")
+  public String getStatus() { return status }
+```
 
 ## Using Swagger2Markup
 

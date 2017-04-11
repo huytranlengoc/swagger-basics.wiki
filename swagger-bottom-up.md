@@ -57,7 +57,7 @@ Active @EnableSwagger2
       <version>2.6.0</version>
   </dependency>
 ```
-
+**Test Class**
 ```
 @WebAppConfiguration
 @RunWith(SpringJUnit4ClassRunner.class)

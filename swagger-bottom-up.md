@@ -15,6 +15,8 @@
 
 ## Configuration
 
+Active @EnableSwagger2
+
 ```
         @Bean
 	public Docket newsApi() {
@@ -38,7 +40,8 @@
 
 ## Annotations
 
-| Annotation         | Description   | Example |
-| ------------------ | ------------- | ------- |
-| @ApiModelProperty  | Content Cell  |         |
-| Content Cell       | Content Cell  |         |
+| Annotation         | Description    | Example                                                 |
+| ------------------ | -------------- | ------------------------------------------------------- |
+| @ApiModelProperty  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
+| @ApiOperation      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
+| @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)})

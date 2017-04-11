@@ -44,8 +44,8 @@ Active @EnableSwagger2
 | ------------------ | -------------- | ------------------------------------------------------- |
 | @ApiModelProperty  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
 | @ApiOperation      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
-| @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)})
-
+| @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)}) |
+| @ApiImplicitParam  | ApiImplicitParam | @ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header") |
 ## Using Swagger2Markup
 
 ### Config

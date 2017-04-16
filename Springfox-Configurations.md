@@ -1,4 +1,4 @@
-## Library (Use springfox)
+## Library
 #### Maven:
 ```
    <dependency>

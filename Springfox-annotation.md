@@ -1,6 +1,5 @@
 ## Overview Annotations ([Link ref](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X))
 
-
 | Annotation         | Description    |
 | ------------------ | -------------- |
 | [@ApiModelProperty](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apimodelproperty)  | Model      of parameter or response|
@@ -9,7 +8,7 @@
 | [@ApiParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiparam) | ApiParam of query, path, header, body | 
 | [@ApiImplicitParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiimplicitparam-apiimplicitparams)  | Override param or prior fitler param  | 
 
-## Detail annotation:
+## Detail annotations:
 ### @ApiModelProperty
 
 Be used to describe model of parameter from request or model of result from response

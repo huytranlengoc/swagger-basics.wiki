@@ -31,34 +31,31 @@ Result:
 
 ### @ApiResponses, @ApiResponse
 
-Example:
-
-```
-```
-Result:
-
-
-### @ApiOperation
+Be used to describe a response or a list of responses of specific path
 
 Example:
 
 ```
+@ApiResponses(value = { 
+      @ApiResponse(code = 400, message = "Invalid ID"),
+      @ApiResponse(code = 404, message = "User not found") 
+      @ApiResponse(code = 200, message = "OK", response = User.class)})
 ```
 Result:
 
-### @ApiOperation
+![image](https://cloud.githubusercontent.com/assets/11662835/25072090/07213b04-22f1-11e7-9789-9e98eed5d864.png)
+
+### @ApiImplicitParam, @ApiImplicitParams
 
 Example:
 
 ```
+ @ApiImplicitParams({
+    @ApiImplicitParam(name = "pageSize", value = "Size of page", required = false, dataType = "string", paramType = "query"),
+    @ApiImplicitParam(name = "pageNumber", value = "Page no", required = false, dataType = "string", paramType = "query"),
+  })
+
 ```
 Result:
 
-
-### @ApiOperation
-
-Example:
-
-```
-```
-Result:
+![image](https://cloud.githubusercontent.com/assets/11662835/25072106/425fed3c-22f1-11e7-9b3e-7fbbc0d60ff5.png)

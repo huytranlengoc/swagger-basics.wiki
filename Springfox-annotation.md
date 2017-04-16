@@ -71,10 +71,10 @@ Result
 
 Be used to describe parameter of request (include parameter in **path**, **query**, **body**, **header** or **form**)  
 => it will translate to the Parameter Object.  
-Just use in there case:
- * In case we don't use annotation of JAX-RS or Spring Request annotations (@PathVariable, @RequestParam, @RequestBody)
- * In case we want to override existing parameter of JAX-RS annotations (or Spring annotations)
- * In case the parameter that is used by a filter or another resource prior to reaching its method of rest controller
+Just use in there cases: ([refer](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X#apiimplicitparam-apiimplicitparams))
+ * We don't use annotation of JAX-RS or Spring Request annotations (@PathVariable, @RequestParam,...)
+ * We want to override existing parameter of JAX-RS annotations (or Spring annotations)
+ * The parameter that is used by a filter or another resource prior to reaching its method of rest controller
 
 Example:
 
@@ -82,7 +82,7 @@ Example:
  @ApiImplicitParams({
 		@ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header"),
 		@ApiImplicitParam(name = "userId", value = "ID of User who created new course", required = true, dataType = "long", paramType = "path")})
-	public ResponseEntity<?> createCourses(@PathVariable("userId") String userId, 
+ public ResponseEntity<?> createCourses(@PathVariable("userId") String userId, 
 			@RequestBody Course course);
 
 ```

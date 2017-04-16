@@ -1,13 +1,13 @@
 ## Overview Annotations ([Link ref](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X))
 
 
-| Annotation         | Description    | Example                                                 |
-| ------------------ | -------------- | ------------------------------------------------------- |
-| [@ApiModelProperty](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apimodelproperty)  | Model      of parameter or response|  @ApiModelProperty(value = "User Id", required = true)  |
-| [@ApiOperation](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apioperation)      | Operation  of specific url|  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
-| [@ApiResponses](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiresponses-apiresponse)      | Responses of specific url  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)}) |
-| [@ApiParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiparam) | ApiParam of query, path, header, body | @ApiParam(value = "name that need to be updated", required = true) @PathParam("username") String username |
-| [@ApiImplicitParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiimplicitparam-apiimplicitparams)  | Override param or prior fitler param  | @ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header") |
+| Annotation         | Description    |
+| ------------------ | -------------- |
+| [@ApiModelProperty](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apimodelproperty)  | Model      of parameter or response|
+| [@ApiOperation](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apioperation)      | Operation  of specific url| 
+| [@ApiResponses](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiresponses-apiresponse)      | Responses of specific url  |
+| [@ApiParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiparam) | ApiParam of query, path, header, body | 
+| [@ApiImplicitParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiimplicitparam-apiimplicitparams)  | Override param or prior fitler param  | 
 
 ## Detail annotation:
 ### @ApiModelProperty

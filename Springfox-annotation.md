@@ -3,11 +3,11 @@
 
 | Annotation         | Description    | Example                                                 |
 | ------------------ | -------------- | ------------------------------------------------------- |
-| @ApiModelProperty  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
-| @ApiOperation      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
-| @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)}) |
-| @ApiParam | ApiParam | @ApiParam(value = "name that need to be updated", required = true) @PathParam("username") String username |
-| @ApiImplicitParam  | ApiImplicitParam | @ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header") |
+| [@ApiModelProperty](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apimodelproperty)  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
+| [@ApiOperation](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apioperation)      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
+| [@ApiResponses](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiresponses-apiresponse)      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)}) |
+| [@ApiParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiparam) | ApiParam of query, path, header, body | @ApiParam(value = "name that need to be updated", required = true) @PathParam("username") String username |
+| [@ApiImplicitParam](https://github.com/huytranlengoc/swagger-basics/wiki/Springfox-annotation#apiimplicitparam-apiimplicitparams)  | ApiImplicitParam | @ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header") |
 
 ## Detail annotation:
 ### @ApiModelProperty

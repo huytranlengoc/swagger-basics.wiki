@@ -1,3 +1,15 @@
+## Overview Annotations ([Link ref](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X))
+
+
+| Annotation         | Description    | Example                                                 |
+| ------------------ | -------------- | ------------------------------------------------------- |
+| @ApiModelProperty  | Api Model      |  @ApiModelProperty(value = "User Id", required = true)  |
+| @ApiOperation      | Api Operation  |  @ApiOperation(value = "User information", notes = "retrieves user", response = User.class)       |
+| @ApiResponses      | Api Responses  | @ApiResponses(value = {@ApiResponse(code = 200, message = "specified user", response = User.class)}) |
+| @ApiParam | ApiParam | @ApiParam(value = "name that need to be updated", required = true) @PathParam("username") String username |
+| @ApiImplicitParam  | ApiImplicitParam | @ApiImplicitParam(name = "x-auth-token", value = "token", required = true, dataType = "string", paramType = "header") |
+
+## Detail annotation:
 ### @ApiModelProperty
 
 Be used to describe model of parameter from request or model of result from response

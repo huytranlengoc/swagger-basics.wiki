@@ -100,5 +100,5 @@ Example:
 ```
 Result:
 
-![image](https://cloud.githubusercontent.com/assets/11662835/25072489/af854e5e-22f9-11e7-9b55-cf68addc6087.png)
+![a](https://cloud.githubusercontent.com/assets/11662835/25072515/5a7841d6-22fa-11e7-88b1-8f07f428ebb4.PNG)
 
